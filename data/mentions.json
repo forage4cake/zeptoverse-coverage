@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24 12:05 UTC",
+  "updated_at": "2026-12-01 13:16 UTC",
   "mentions": [
     {
       "url": "https://podcasts.apple.com/us/podcast/the-zeptoverse-how-cern-is-searching-for-physics/id1874948322?i=1000803100590&uo=4",
@@ -420,6 +420,51 @@
       "title": "What is the zeptoverse?",
       "source": "BBC News",
       "summary": "BBC science correspondent, Pallab Ghosh, takes us into the zeptoverse and explains how it could change our ideas of how the universe works.",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pWXK5cRfF88",
+      "title": "Did CERN Just Change Reality? (The Zeptoverse & the Meaning of Life)",
+      "source": "YouTube",
+      "summary": "Did CERN Just Change Reality?",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oFhNcRzwZE0",
+      "title": "Zoom 100 Billion Times Smaller Than an Atom: Inside CERN's Zeptoverse",
+      "source": "YouTube",
+      "summary": "Zoom 100 Billion Times Smaller Than an Atom: Inside CERN's Zeptoverse",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SU75BzxeqZ8",
+      "title": "Why the Zeptoverse Could Matter to All of Us",
+      "source": "YouTube",
+      "summary": "Why the Zeptoverse Could Matter to All of Us",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5pvgxkkv4dzo",
+      "title": "The zeptoverse: what is it and how will it transform physics?",
+      "source": "BBC News",
+      "summary": "Researchers have detected signals from the smallest distances ever probed.",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.euronews.com/2026/11/05/zeptoverse-cern-scientists-uncover-evidence-of-extraordinarily-rare-particle-decay",
+      "title": "‘Zeptoverse’: CERN scientists uncover evidence of extraordinarily rare particle decay",
+      "source": "euronews.com",
+      "summary": "Scientists at CERN have found evidence of an extraordinarily rare particle decay using the Large Hadron Collider.",
       "date": "",
       "image": "",
       "image_license": ""
