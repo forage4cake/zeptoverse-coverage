@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-01 13:16 UTC",
+  "updated_at": "2026-12-08 12:12 UTC",
   "mentions": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/extra-journey-into-the-zeptoverse/id417001442?i=1000806311659&uo=4",
+      "title": "Extra: Journey into the zeptoverse",
+      "source": "Apple Podcasts",
+      "summary": "Guest: Harry Cliff, Experimental Particle Physicist in the High Energy Physics Group at the University of Cambridge and a member of the LHCb experiment at CERN",
+      "date": "2026-12-08",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/rip-slopaganda-zeptoverse/id1686841111?i=1000806242168&uo=4",
+      "title": "RIP, Slopaganda, Zeptoverse",
+      "source": "Apple Podcasts",
+      "summary": "Michael Cain and Warren Buffet take the long napOxford's word of the yearZeptoverse...",
+      "date": "2026-12-07",
+      "image": "",
+      "image_license": ""
+    },
     {
       "url": "https://podcasts.apple.com/us/podcast/the-zeptoverse-how-cern-is-searching-for-physics/id1874948322?i=1000803100590&uo=4",
       "title": "The Zeptoverse: How CERN Is Searching for Physics Beyond the Standard Model",
@@ -78,6 +96,15 @@
       "title": "Humanoides en bolsa, el secreto del Zeptoverso y tu banco en manos de la IA",
       "source": "Apple Podcasts",
       "summary": "¡Bienvenido a bitia-tec, tu dosis diaria de noticias tecnológicas que te dejarán boquiabierto!",
+      "date": "2026-11-05",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.euronews.com/video/2026/11/05/zeptoverse-cern-scientists-uncover-evidence-of-extraordinarily-rare-particle-decay",
+      "title": "Video. ‘Zeptoverse’: CERN scientists uncover evidence of extraordinarily rare particle decay",
+      "source": "euronews.com",
+      "summary": "Video.",
       "date": "2026-11-05",
       "image": "",
       "image_license": ""
@@ -465,6 +492,15 @@
       "title": "‘Zeptoverse’: CERN scientists uncover evidence of extraordinarily rare particle decay",
       "source": "euronews.com",
       "summary": "Scientists at CERN have found evidence of an extraordinarily rare particle decay using the Large Hadron Collider.",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OJYCCLXm81I",
+      "title": "CERN and the Zeptoverse Discovery",
+      "source": "YouTube",
+      "summary": "CERN and the Zeptoverse Discovery",
       "date": "",
       "image": "",
       "image_license": ""
