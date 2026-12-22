@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15 12:39 UTC",
+  "updated_at": "2026-12-22 17:58 UTC",
   "mentions": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/from-artemis-ii-to-the-zeptoverse-scientific/id6840932819?i=1000808900042&uo=4",
+      "title": "From Artemis II to the Zeptoverse - Scientific Successes of 2026",
+      "source": "Apple Podcasts",
+      "summary": "Become a supporter of this podcast: https://www.spreaker.com/podcast/the-daily-pulse--7630883/support.",
+      "date": "2026-12-22",
+      "image": "",
+      "image_license": ""
+    },
     {
       "url": "https://podcasts.apple.com/us/podcast/extra-journey-into-the-zeptoverse/id417001442?i=1000806311659&uo=4",
       "title": "Extra: Journey into the zeptoverse",
@@ -555,6 +564,15 @@
       "title": "What is the zeptoverse?",
       "source": "BBC News",
       "summary": "BBC science correspondent, Pallab Ghosh, takes us into the zeptoverse and explains how it could change our ideas of how the universe works.",
+      "date": "",
+      "image": "",
+      "image_license": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=n0RSURMQSU4",
+      "title": "THE ZEPTOVERSE",
+      "source": "YouTube",
+      "summary": "THE ZEPTOVERSE",
       "date": "",
       "image": "",
       "image_license": ""
